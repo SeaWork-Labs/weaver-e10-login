@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "E10 平台的登录认证工具，支持 OAuth2.0 浏览器授权登录、ETEAMSID 手动写入、登录状态查询与多环境（Profile）切换。"
+}
